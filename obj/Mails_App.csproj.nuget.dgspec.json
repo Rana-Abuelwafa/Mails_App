@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\waslaa\\api\\WaslaAPI\\Mails_App\\Mails_App.csproj": {}
+    "D:\\Mails_App\\Mails_App\\Mails_App.csproj": {}
   },
   "projects": {
-    "D:\\waslaa\\api\\WaslaAPI\\Mails_App\\Mails_App.csproj": {
+    "D:\\Mails_App\\Mails_App\\Mails_App.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\waslaa\\api\\WaslaAPI\\Mails_App\\Mails_App.csproj",
+        "projectUniqueName": "D:\\Mails_App\\Mails_App\\Mails_App.csproj",
         "projectName": "Mails_App",
-        "projectPath": "D:\\waslaa\\api\\WaslaAPI\\Mails_App\\Mails_App.csproj",
+        "projectPath": "D:\\Mails_App\\Mails_App\\Mails_App.csproj",
         "packagesPath": "C:\\Users\\Pro\\.nuget\\packages\\",
-        "outputPath": "D:\\waslaa\\api\\WaslaAPI\\Mails_App\\obj\\",
+        "outputPath": "D:\\Mails_App\\Mails_App\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -61,6 +61,10 @@
             "MimeKit": {
               "target": "Package",
               "version": "[4.12.0, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
             }
           },
           "imports": [

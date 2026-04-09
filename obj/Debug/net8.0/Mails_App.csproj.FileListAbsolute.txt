@@ -24,3 +24,16 @@ D:\waslaa\api\WaslaAPI\Mails_App\obj\Debug\net8.0\Mails_App.dll
 D:\waslaa\api\WaslaAPI\Mails_App\obj\Debug\net8.0\refint\Mails_App.dll
 D:\waslaa\api\WaslaAPI\Mails_App\obj\Debug\net8.0\Mails_App.pdb
 D:\waslaa\api\WaslaAPI\Mails_App\obj\Debug\net8.0\ref\Mails_App.dll
+D:\Mails_App\Mails_App\bin\Debug\net8.0\Mails_App.deps.json
+D:\Mails_App\Mails_App\bin\Debug\net8.0\Mails_App.dll
+D:\Mails_App\Mails_App\bin\Debug\net8.0\Mails_App.pdb
+D:\Mails_App\Mails_App\obj\Debug\net8.0\Mails_App.csproj.AssemblyReference.cache
+D:\Mails_App\Mails_App\obj\Debug\net8.0\Mails_App.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mails_App\Mails_App\obj\Debug\net8.0\Mails_App.AssemblyInfoInputs.cache
+D:\Mails_App\Mails_App\obj\Debug\net8.0\Mails_App.AssemblyInfo.cs
+D:\Mails_App\Mails_App\obj\Debug\net8.0\Mails_App.csproj.CoreCompileInputs.cache
+D:\Mails_App\Mails_App\obj\Debug\net8.0\Mails_App.sourcelink.json
+D:\Mails_App\Mails_App\obj\Debug\net8.0\Mails_App.dll
+D:\Mails_App\Mails_App\obj\Debug\net8.0\refint\Mails_App.dll
+D:\Mails_App\Mails_App\obj\Debug\net8.0\Mails_App.pdb
+D:\Mails_App\Mails_App\obj\Debug\net8.0\ref\Mails_App.dll

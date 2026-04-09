@@ -1,5 +1,6 @@
 ﻿using MailKit.Net.Smtp;
 using MailKit.Security;
+using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using MimeKit;
 using Org.BouncyCastle.Ocsp;
@@ -15,11 +16,13 @@ namespace Mails_App
     public class MailSettingDao
     {
         MailSettings Mail_Settings = null;
-        public MailSettingDao(IOptions<MailSettings> options)
+        
+        public MailSettingDao(IOptions<MailSettings> options )
         {
             Mail_Settings = options.Value;
+    
         }
-        public bool SendMail(MailData Mail_Data)
+        public bool SendMail(MailData Mail_Data, ILogger _logger)
         {
 
             try
@@ -61,6 +64,11 @@ namespace Mails_App
             }
             catch (Exception ex)
             {
+                if(_logger != null)
+                {
+                    _logger.LogWarning($"Send Mail error : {ex.Message}");
+                }
+                
                 // Exception Details
                 return false;
             }
